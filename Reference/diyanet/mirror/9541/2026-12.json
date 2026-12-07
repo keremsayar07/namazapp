@@ -637,8 +637,29 @@
       "KibleSaati": "11:10",
       "Ogle": "13:11",
       "Yatsi": "19:18"
+    },
+    "2026-12-31": {
+      "HicriTarihKisa": "22.7.1448",
+      "HicriTarihKisaIso8601": null,
+      "HicriTarihUzun": "22 Recep 1448",
+      "HicriTarihUzunIso8601": null,
+      "AyinSekliURL": "https://namazvakti.diyanet.gov.tr/images/sd1.gif",
+      "MiladiTarihKisa": "31.12.2026",
+      "MiladiTarihKisaIso8601": "31.12.2026",
+      "MiladiTarihUzun": "31 Aralık 2026 Perşembe",
+      "MiladiTarihUzunIso8601": "2026-12-31T00:00:00.0000000+03:00",
+      "GreenwichOrtalamaZamani": 3.0,
+      "Aksam": "17:52",
+      "Gunes": "08:22",
+      "GunesBatis": "17:45",
+      "GunesDogus": "08:29",
+      "Ikindi": "15:31",
+      "Imsak": "06:50",
+      "KibleSaati": "11:11",
+      "Ogle": "13:12",
+      "Yatsi": "19:18"
     }
   },
-  "dayCount": 30,
-  "lastUpdatedUTC": "2026-12-04T05:41:14Z"
+  "dayCount": 31,
+  "lastUpdatedUTC": "2026-12-07T16:35:29Z"
 }

@@ -1,8 +1,8 @@
 {
-  "generatedAtUTC": "2026-12-04T05:41:28Z",
+  "generatedAtUTC": "2026-12-07T16:35:43Z",
   "provenance": "Diyanet İşleri Başkanlığı vakitlerini yeniden yayımlayan üçüncü taraf ayna (ezanvakti.emushaf.net). Birincil kaynak değildir — bkz. PROVENANCE.md.",
   "verificationStatus": "BEKLEMEDE — bkz. PROVENANCE.md",
-  "totalDayRecords": 1117,
+  "totalDayRecords": 1151,
   "coverage": {
     "9541": {
       "province": "İSTANBUL",
@@ -12,9 +12,10 @@
         "2026-08": 13,
         "2026-09": 19,
         "2026-11": 28,
-        "2026-12": 30
+        "2026-12": 31,
+        "2027-01": 3
       },
-      "totalDays": 90
+      "totalDays": 94
     },
     "9206": {
       "province": "ANKARA",
@@ -25,9 +26,10 @@
         "2026-09": 21,
         "2026-10": 1,
         "2026-11": 30,
-        "2026-12": 31
+        "2026-12": 31,
+        "2027-01": 5
       },
-      "totalDays": 94
+      "totalDays": 99
     },
     "9560": {
       "province": "İZMİR",
@@ -37,9 +39,10 @@
         "2026-08": 13,
         "2026-09": 19,
         "2026-11": 28,
-        "2026-12": 30
+        "2026-12": 31,
+        "2027-01": 3
       },
-      "totalDays": 90
+      "totalDays": 94
     },
     "9225": {
       "province": "ANTALYA",
@@ -50,9 +53,10 @@
         "2026-09": 21,
         "2026-10": 1,
         "2026-11": 30,
-        "2026-12": 31
+        "2026-12": 31,
+        "2027-01": 5
       },
-      "totalDays": 94
+      "totalDays": 99
     },
     "9479": {
       "province": "GAZİANTEP",
@@ -76,9 +80,10 @@
         "2026-09": 22,
         "2026-10": 1,
         "2026-11": 30,
-        "2026-12": 31
+        "2026-12": 31,
+        "2027-01": 6
       },
-      "totalDays": 94
+      "totalDays": 100
     },
     "9451": {
       "province": "ERZURUM",
@@ -89,9 +94,10 @@
         "2026-09": 21,
         "2026-10": 1,
         "2026-11": 30,
-        "2026-12": 31
+        "2026-12": 31,
+        "2027-01": 5
       },
-      "totalDays": 94
+      "totalDays": 99
     },
     "9905": {
       "province": "TRABZON",
@@ -153,9 +159,10 @@
         "2026-08": 13,
         "2026-09": 19,
         "2026-11": 28,
-        "2026-12": 30
+        "2026-12": 31,
+        "2027-01": 4
       },
-      "totalDays": 90
+      "totalDays": 95
     }
   },
   "note": "Ayna kayan ~31 günlük bir pencere döndürüyor. Bu iş düzenli çalıştıkça arşiv kendiliğinden büyür; bir yıl sonra tam mevsimsel kapsama oluşur."
